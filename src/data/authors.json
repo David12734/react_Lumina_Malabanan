@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Sarah Jenkins",
+    "initial": "S",
+    "role": "Design Editor",
+    "articles": 24,
+    "followers": "12.4k"
+  },
+  {
+    "name": "David Chen",
+    "initial": "D",
+    "role": "Tech Writer",
+    "articles": 18,
+    "followers": "9.1k"
+  },
+  {
+    "name": "Elena Rodriguez",
+    "initial": "E",
+    "role": "Lifestyle Contributor",
+    "articles": 31,
+    "followers": "15.7k"
+  },
+  {
+    "name": "Marcus Thorne",
+    "initial": "M",
+    "role": "Architecture Critic",
+    "articles": 12,
+    "followers": "6.3k"
+  }
+]
